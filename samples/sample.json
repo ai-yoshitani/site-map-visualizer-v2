@@ -1,0 +1,29 @@
+{
+  "root": "https://example.com",
+  "pages": [
+    {
+      "url": "https://example.com",
+      "title": "Example Domain",
+      "status": 200,
+      "depth": 0,
+      "parent": null,
+      "children": ["https://example.com/about"],
+      "error": null
+    },
+    {
+      "url": "https://example.com/about",
+      "title": "About Us",
+      "status": 200,
+      "depth": 1,
+      "parent": "https://example.com",
+      "children": [],
+      "error": null
+    }
+  ],
+  "edges": {
+    "https://example.com": ["https://example.com/about"],
+    "https://example.com/about": []
+  },
+  "errors": []
+}
+
